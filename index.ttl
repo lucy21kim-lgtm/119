@@ -1,0 +1,53 @@
+@prefix ex: <http://example.org/edu/> .
+@prefix schema: <https://schema.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+### 📝 [국어] 우리들의 말과 글
+ex:KOR_2_01 a ex:AchievementStandard ;
+    rdfs:label "📖 [2국02-01] 글자, 단어, 문장 읽기" ;
+    ex:description "글자, 단어, 문장을 소리 내어 읽으며 읽기의 즐거움을 느껴요!" ;
+    ex:targetGrade "초등 1~2학년" ;
+    ex:teachingResource ex:TeacherResource_KOR .
+
+ex:TeacherResource_KOR a schema:LearningResource ;
+    schema:name "👨‍� 에듀넷 티클리어 - 국어 1~2학년군 교수학습 자료" ;
+    schema:description "2022 개정 교육과정 국어과 성취기준에 따른 읽기 지도안 및 활동지 모음" ;
+    schema:url <https://www.edunet.net/nedu/ncicList.do?menu_id=626> ;
+    schema:learningResourceType "Lesson Plan" ;
+    ex:usabilityForTeacher "⭐⭐⭐⭐⭐" .
+
+### 🌍 [사회] 우리가 사는 세상
+ex:SOC_4_01 a ex:AchievementStandard ;
+    rdfs:label "📍 [4사01-01] 우리 지역의 위치와 모습" ;
+    ex:description "지도를 보며 우리가 사는 고장의 위치와 멋진 장소들을 찾아봐요!" ;
+    ex:targetGrade "초등 3~4학년" ;
+    ex:teachingResource ex:TeacherResource_SOC .
+
+ex:TeacherResource_SOC a schema:LearningResource ;
+    schema:name "�‍🏫 에듀넷 티클리어 - 사회 3~4학년군 교수학습 과정안" ;
+    schema:description "우리 지역의 위치와 특성을 지도하는 수업 지도안 및 디지털 영상 지도 활용 가이드" ;
+    schema:url <https://www.edunet.net/nedu/ncicList.do?menu_id=626> ;
+    schema:learningResourceType "Lesson Plan" ;
+    ex:usabilityForTeacher "⭐⭐⭐⭐⭐" .
+
+### 🔢 [수학] 척척박사 숫자 나라
+ex:MATH_6_01 a ex:AchievementStandard ;
+    rdfs:label "🍰 [6수01-04] 분수의 나눗셈" ;
+    ex:description "피자를 똑같이 나누는 것처럼 분수의 나눗셈 원리를 재미있게 배워요!" ;
+    ex:targetGrade "초등 5~6학년" ;
+    ex:teachingResource ex:TeacherResource_MATH .
+
+ex:TeacherResource_MATH a schema:LearningResource ;
+    schema:name "�‍🏫 T-CLEAR (티클리어) - 분수의 나눗셈 수업 지도안" ;
+    schema:description "실생활 예시를 활용한 분수의 나눗셈 원리 지도안 및 평가 자료" ;
+    schema:url <https://www.edunet.net/nedu/ncicList.do?menu_id=626> ;
+    schema:learningResourceType "Lesson Plan" ;
+    ex:usabilityForTeacher "⭐⭐⭐⭐⭐" .
+
+### 🎨 디자인 스타일 가이드 (어린이용)
+ex:StyleGuide a ex:DesignConfig ;
+    ex:primaryColor "#FFEB3B" ; # 밝은 노란색 (활기참)
+    ex:secondaryColor "#4CAF50" ; # 초록색 (성장)
+    ex:font "NanumGothicCoding" ;
+    ex:iconSet "Emoji-Based" .
